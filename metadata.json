@@ -1,0 +1,7 @@
+{
+  "name": "CloudArchitect AI",
+  "description": "An agentic AI for cloud architecture optimization and cost management. Analyze diagrams, get multi-cloud suggestions, and reduce your AWS/Azure/GCP bills.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
